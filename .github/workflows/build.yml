@@ -40,7 +40,7 @@ jobs:
             type=sha,prefix=
 
       - name: Build and push operator image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: true
@@ -82,7 +82,7 @@ jobs:
             type=sha,prefix=
 
       - name: Build and push sidecar image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: Dockerfile.sidecar

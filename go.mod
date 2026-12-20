@@ -1,8 +1,6 @@
 module github.com/payback159/enshrouded-operator
 
-go 1.25.3
-
-toolchain go1.25.9
+go 1.25.9
 
 require (
 	github.com/onsi/ginkgo/v2 v2.27.2
